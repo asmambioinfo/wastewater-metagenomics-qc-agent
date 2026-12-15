@@ -1,0 +1,2 @@
+# Only needed for --live mode. Offline mode uses the Python standard library.
+openai>=1.0.0
