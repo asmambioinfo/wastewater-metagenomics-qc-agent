@@ -44,14 +44,8 @@ Responses API and deterministic Python QC rules.
 All three QC metrics failed their illustrative thresholds.
 The agent recommended holding the sample for scientist review.
 
-## Safety and limitations
-
-- Synthetic demonstration data only; never include real patient, sample or employer datasets.
-- This is a proof of concept, not a deployed production agent.
-- The rules are deterministic; the LLM is limited to calling the QC tool and explaining results.
-- No database integration, Nextflow execution, accreditation validation, automated decision authorization, or evidence of production-scale operation is claimed.
-- Do not publish code, thresholds or workflow logic owned by an employer without appropriate authorization.
-
-## Publication checklist
-
-Confirm ownership and permission to publish, review all code for confidential or proprietary information, and decide on a license only after confirming you own the rights to license it. Until then, this folder has **no open-source license**.
+## Limitations
+- Uses synthetic sample data for demonstration purposes.
+- This is a proof of concept, not a production deployment.
+- QC rules are deterministic; the LLM calls the QC evaluation tool and explains the results.
+- Database integration, Nextflow execution, and production-scale validation are not included.
