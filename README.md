@@ -31,11 +31,18 @@ python3 wastewater_qc_agent.py --live
 
 The live path specifies `gpt-5.6` in the current source. It requires an account with access to that model and a compatible OpenAI Python SDK. If unavailable, use the offline mode or change the model to one available to your account.
 
-## Example demonstration
+### Live OpenAI API Example
 
-Default inputs: sample `WW-001`, 72% Q30, 8 million read pairs, 45% human DNA.
+The example below demonstrates the agent evaluating a
+synthetic wastewater sequencing sample using the OpenAI
+Responses API and deterministic Python QC rules.
 
-Expected result: FAIL. All three illustrative thresholds are exceeded in the failure direction. The action is **hold sample and request scientist review**.
+![Live wastewater QC agent output](images/qc_live_demo.png)
+
+**Result:** FAIL
+
+All three QC metrics failed their illustrative thresholds.
+The agent recommended holding the sample for scientist review.
 
 ## Safety and limitations
 
